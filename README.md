@@ -291,8 +291,6 @@ Ensure the PHP application reads the environment variable using:
 getenv('FINDIP_TOKEN')
 ```
 
-Never expose your API token in client-side JavaScript or a public GitHub repository.
-
 ### Step 5 — Start the Application
 
 ```bash
