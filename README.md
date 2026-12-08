@@ -427,9 +427,9 @@ Responsible disclosure is encouraged.
 
 ## 👨‍💻 Developer & Credits
 
-### Maloy Roy Orko
+### **Maloy Roy Orko**
 
-**Project Creator & Developer**
+**Security Researcher**
 
 NetPrivacy was conceptualized and developed under the direction of Maloy Roy Orko with AI-assisted development using OpenAI's ChatGPT.
 
